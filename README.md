@@ -102,7 +102,7 @@ Keep Cloudflare Access enabled. The web Service defaults to NodePort `30173`, wh
 
 CI and the API image use Go 1.27.4, which includes the fix for [GO-2026-6859](https://pkg.go.dev/vuln/GO-2026-6859). The module's language version remains Go 1.26.
 
-Use Go 1.27.4 or a patched later release and Node.js 26.13.1 with npm 11.20.0. Install the private frontend package once:
+Use Go 1.27.4 or a patched later release and Node.js 26.15.1 with npm 11.21.3. Install the private frontend package once:
 
 ```sh
 npm --prefix web ci
