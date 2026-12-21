@@ -5,7 +5,7 @@ RUN HUSKY=0 npm ci
 COPY web/ ./
 RUN npm run build
 
-FROM nginx:1.31.8-alpine@sha256:fed7e14be83cbd2661a75cdc5b872d936cf155d46c327084d30b8df19ae88d72
+FROM nginx:1.31.11-alpine@sha256:25a0ee122bb000ec1286aa01f6dd34c8e01fb1a2c730e723398c513093cdc2c8
 COPY deploy/nginx.conf /etc/nginx/conf.d/default.conf
 COPY --from=build /src/web/dist/ /usr/share/nginx/html/
 EXPOSE 8080
