@@ -17,14 +17,14 @@
         "valuesObject": {
           "api": {
             "image": {
-              "digest": "sha256:d61f20f2662aa065dae549e4a86c68ecf7c2f9946e0f22d7ab272eb0a7a9d396",
+              "digest": "sha256:b6bda40858699ec44d862e709e723c90149f28e1f8eddf8fadcd388b7def5c41",
               "repository": "ghcr.io/narumiruna/logice-api",
               "tag": ""
             }
           },
           "web": {
             "image": {
-              "digest": "sha256:65ba20b7c9131a53109ac29e52bac240e7768ca9229f2044ed61d097541ff6fd",
+              "digest": "sha256:0abdbbdebd1a292200b3dfeeb68c5ced2f790b4163d59de98b93a6711c5a8bad",
               "repository": "ghcr.io/narumiruna/logice-web",
               "tag": ""
             }
@@ -33,7 +33,7 @@
       },
       "path": "charts/logice",
       "repoURL": "https://github.com/narumiruna/logice",
-      "targetRevision": "eac11e52a34e82b142482dec6996f9043a70ab7f"
+      "targetRevision": "adbfdb7d36b824655eef7b2b349bd15d553b4da3"
     },
     "syncPolicy": {
       "automated": {
